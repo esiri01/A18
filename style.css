@@ -1,0 +1,51 @@
+/* Base */
+body { margin: 0; font-family: Arial, sans-serif; line-height: 1.6; }
+.container { max-width: 1100px; margin: auto; padding: 0 20px; }
+
+/* Header */
+.header { background: #fff; border-bottom: 1px solid #eee; }
+.header-inner { display: flex; justify-content: space-between; align-items: center; padding: 15px 0; }
+.logo { height: 40px; }
+.nav { display: flex; gap: 15px; }
+.nav a { text-decoration: none; color: #333; }
+.nav .cta { background: #4f46e5; color: #fff; padding: 6px 12px; border-radius: 4px; }
+.hamburger { display: none; background: none; border: none; font-size: 1.5rem; cursor: pointer; }
+
+/* Hero */
+.hero { padding: 60px 20px; text-align: center; background: #f9fafb; }
+.hero h2 { font-size: 2rem; }
+.highlight { color: #4f46e5; }
+.btn-primary { background: #4f46e5; color: white; padding: 10px 20px; border-radius: 4px; text-decoration: none; }
+.btn-outline { border: 1px solid #ccc; padding: 10px 20px; border-radius: 4px; text-decoration: none; }
+.actions { margin-top: 20px; display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; }
+
+/* Sections */
+.highlights, .grid { display: grid; gap: 20px; }
+
+.highlights { grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); margin: 40px 0; }
+.grid { grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); margin-top: 20px; }
+.card { background: white; padding: 20px; border: 1px solid #eee; border-radius: 8px; }
+
+/* Contact */
+.contact { background: #f9fafb; padding: 40px 20px; }
+.contact form { display: grid; gap: 10px; margin-top: 20px; }
+.contact input, .contact textarea { padding: 10px; border: 1px solid #ccc; border-radius: 4px; width: 100%; }
+
+/* Footer */
+.footer { background: #fff; border-top: 1px solid #eee; padding: 20px 20px; text-align: center; }
+.logo-small { height: 30px; margin-right: 10px; }
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .nav { 
+    display: none; 
+    flex-direction: column; 
+    background: white; 
+    position: absolute; 
+    top: 60px; right: 20px; 
+    border: 1px solid #eee; 
+    padding: 10px; 
+  }
+  .nav.show { display: flex; }
+  .hamburger { display: block; }
+}
